@@ -154,9 +154,9 @@ main {
         padding: 15px;
     }
 }
-/* Improve Read More link contrast */
 .article-card a {
-    color: #003366 !important;
+    color: #003366;
+    background-color: #ffffff;
     font-weight: bold;
     text-decoration: underline;
 }
